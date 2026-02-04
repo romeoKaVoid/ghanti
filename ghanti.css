@@ -1,0 +1,30 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    background-color: rgb(23, 173, 254);
+}
+
+.image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+}
+img{
+    max-width: 100%;
+    background-color: aliceblue;
+    border-radius: 50%;
+}
+
+.move {
+    animation: clickMove 0.3s ease;
+  }
+
+@keyframes clickMove {
+  0%   { transform: translateX(0); }
+  20%  { transform: translateX(-6px); }
+  40%  { transform: translateX(6px); }
+  60%  { transform: translateX(-6px); }
+  80%  { transform: translateX(6px); }
+  100% { transform: translateX(0); }
+}

@@ -1,0 +1,44 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghanti</title>
+    <link rel="stylesheet" href="ghanti.css">
+
+</head>
+<body>
+    <div class="image">
+        <div class="img">
+            <img  id="soundImage" src="images.png" alt="ghanti">
+        </div>
+        <audio id="onClick" src="ting.mp3" type="audio/mpeg"></audio>
+    </div>
+<script>
+
+   const img = document.getElementById("soundImage");
+
+  img.onclick = () => {
+    img.classList.add("move");
+
+    // remove class so animation can replay
+    setTimeout(() => {
+      img.classList.remove("move");
+    }, 300);
+  };
+  
+
+  const sound = document.getElementById("onClick");
+
+  document.getElementById("soundImage").addEventListener("click", function () {
+    sound.currentTime = 0; // restart sound
+    sound.play();
+  });
+</script>
+
+</body>
+</html>
+
+
